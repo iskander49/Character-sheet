@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка персонажа</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="card" class ="card red">
+        <h1 id="whois">Громила</h1>
+
+        <button id="stats">Характеристики</button>
+        <button id="inventory">Инвентарь</button>
+
+        <div class="stats active">
+            <p>Сила: 10</p>
+            <p>Ловкость: 10</p>
+            <p>Выносливость: 10</p>
+            <p>Интеллект: 10</p>
+        </div>
+
+        <div class="inventory">
+            <ul>
+                <li>Меч</li>
+                <li>Щит</li>
+                <li>Зелье здоровья</li>
+            </ul>
+        </div>
+
+        <p>Опыт: <span id="experience">0</span></p>
+
+        <button id="complete">Выполнить задание</button>
+        <button id="quest">Оповещение квеста</button>
+
+        <select id="quest-select">
+            <option value="quest1">Боец</option>
+            <option value="quest2">Саппорт</option>
+            <option value="quest3">Гибрид</option>
+        </select>
+    </div>
+    <div id="quest-overlay">
+        <div id="quest-alert">
+            <p>Новый квест: Выйграй катку!</p>
+            <button id="quest-ok">ОК</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

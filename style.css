@@ -1,0 +1,87 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.card {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.red {
+    background-color: rgb(255, 125, 125);
+}
+
+.green {
+    background-color: rgb(146, 255, 146);
+}
+
+.blue {
+    background-color: rgb(146, 146, 255);
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d7e6ca;
+}
+
+.stats {
+    display: none;
+}
+
+.stats.active {
+    display: block;
+    margin-top: 10px;
+}
+
+.inventory {
+    display: none;
+}
+
+.inventory.active {
+    display: block;
+    margin-top: 10px;
+}
+
+#quest-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+#quest-overlay.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#quest-alert {
+    background: #fff;
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
